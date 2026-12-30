@@ -73,7 +73,11 @@ function toast(message) {
   toast.minuteur = setTimeout(() => t.classList.remove("visible"), 3000);
 }
 function parametres() { return new URLSearchParams(location.search); }
-function adresseJeu() { return location.href.split(/[?#]/)[0].replace(/index\.html$/, ""); }
+function adresseJeu() {
+  const a = location.href.split(/[?#]/)[0];
+  // Hors GitHub Pages, certains hébergements ont besoin de « index.html » à la fin
+  return /\.github\.io$/.test(location.hostname) ? a.replace(/index\.html$/, "") : a;
+}
 
 /* Réglage de la connexion (« ?serveur=… » ne sert qu'aux essais) */
 function optionsPeer() {
