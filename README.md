@@ -4,6 +4,8 @@
 
 Rien à installer, pas de compte à créer. Jusqu'à 20 joueurs par partie, petits et grands.
 
+> 🏠 **Réservé à un usage privé et non commercial** : voir la [licence](LICENSE.md).
+
 ### 👉 [Jouer maintenant](https://xtozez.github.io/quizz-jour-de-l-an/)
 *(à ouvrir sur l'ordinateur branché à la TV)*
 
@@ -67,6 +69,8 @@ Oui, avec le clavier de l'ordinateur : **Espace** = suite, **P** = pause, **M** 
 Le Wi-Fi, les pseudos et les scores restent sur les appareils de la partie. Rien n'est enregistré sur GitHub. Le Wi-Fi s'affiche en clair sur la TV : attention aux photos !
 
 ## ✏️ Faire votre propre version
+C'est autorisé pour un usage privé, en gardant la [licence](LICENSE.md).
+
 1. Connectez-vous à GitHub et cliquez sur **Fork**, en haut à droite : vous obtenez votre copie du projet.
 2. Modifiez les questions dans [`questions.js`](questions.js). Le mode d'emploi est écrit au début du fichier.
 3. Dans votre copie, ouvrez **Settings**, puis **Pages**. Sous « Branch », choisissez **main** et **/(root)**, puis **Save**.
@@ -79,6 +83,13 @@ Le Wi-Fi, les pseudos et les scores restent sur les appareils de la partie. Rien
 | `tele.js`, `telephone.js`, `commun.js`, `demarrage.js` | Le fonctionnement du jeu |
 | `style.css` | Les couleurs et la mise en page |
 | `outils/` | Les outils gratuits utilisés |
+
+## 📜 Licence : usage privé uniquement
+Ce jeu est gratuit **pour jouer en famille ou entre amis**. Vous pouvez partager le lien et adapter le jeu pour vos proches.
+
+**Sont interdits sans accord :** la vente, l'usage commercial ou professionnel (bar, animation payante, événement d'entreprise…), les événements ouverts au public et la diffusion de parties en direct ou en vidéo.
+
+Les musiques du blind test ne sont pas couvertes par cette licence : elles appartiennent à leurs auteurs. 👉 [Lire la licence complète](LICENSE.md)
 
 ## 🙏 Crédits
 - Connexion entre la TV et les téléphones : [PeerJS](https://peerjs.com)
